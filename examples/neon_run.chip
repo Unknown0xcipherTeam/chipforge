@@ -1,0 +1,15 @@
+; ChipForge — exemplo "neon run"
+; 32 passos de semicolcheia a 132 bpm.
+; "-" prolonga a nota anterior. R é pausa.
+
+bpm 132
+
+channel lead  square   0.22
+channel bass  triangle 0.30
+channel drums drums    0.20
+
+---
+
+lead  E5 - G5 - B5 - A5 - G5 - E5 - D5 - E5 - G5 - B5 - C6 - B5 - A5 - G5 - E5 - - -
+bass  E2 - E2 - C2 - C2 - D2 - D2 - B1 - B1 - C2 - C2 - G2 - G2 - A2 - A2 - B1 - B1 -
+drums K - H - S - H - K - K - S - H - K - H - S - H - K - K - S - K -

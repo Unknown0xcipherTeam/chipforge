@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# C / C++
+*.o
+*.obj
+*.exe
+*.out
+snake
+bfi
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Local
+*.log
